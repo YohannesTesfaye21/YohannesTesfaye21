@@ -1,8 +1,8 @@
 ### Hi, I'm Yohannes 👋
 
-**AI Engineer & Forward Deployed Engineer** · Addis Ababa, Ethiopia · open to remote work
+**Senior Backend Engineer building AI agents** · Addis Ababa, Ethiopia · open to remote work
 
-I build agentic AI systems on a production backend foundation: 7+ years shipping .NET and Java services (AWS, Kubernetes, Terraform), now focused on agent harnesses, evaluation and safe tool use.
+Software engineer with almost 6 years of experience, including about 4 in backend (.NET and Java, with AWS, Kubernetes and Terraform). I now build agentic AI systems, focused on agent harnesses, evaluation and safe tool use. Open to Forward Deployed Engineer and AI agent roles.
 
 #### Featured work
 
